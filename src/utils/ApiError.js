@@ -3,7 +3,7 @@ class ApiError extends Errror {
         statusCode, 
         message= "Something went wrong",
         error = [], 
-        statck = ""
+        stack = ""
     ){
         super(message)
         this.statusCode = statusCode
